@@ -37,6 +37,21 @@ class RefereeGuardTests(unittest.TestCase):
         with self.assertRaises(RefereeError):
             reverify(candidate, lambda **_: candidate)
 
+    def test_rejects_a_reverification_of_a_different_target(self) -> None:
+        # Regression: confirming must mean the same claim was independently
+        # reproduced, never merely that some vulnerable verdict came back from
+        # whatever test_fn/kwargs the caller happened to pass.
+        candidate = VulnerabilityFinding("session_reuse_after_logout", "acme-test-site", "vulnerable", "d")
+        mismatched = VulnerabilityFinding("session_reuse_after_logout", "some-other-site", "vulnerable", "d")
+        with self.assertRaises(RefereeError):
+            reverify(candidate, lambda **_: mismatched)
+
+    def test_rejects_a_reverification_of_a_different_vulnerability(self) -> None:
+        candidate = VulnerabilityFinding("session_reuse_after_logout", "acme-test-site", "vulnerable", "d")
+        mismatched = VulnerabilityFinding("unauthenticated_network_access", "acme-test-site", "vulnerable", "d")
+        with self.assertRaises(RefereeError):
+            reverify(candidate, lambda **_: mismatched)
+
 
 class SessionReuseRefereeTests(unittest.TestCase):
     """Against the real mock site, mirroring SessionReuseVulnerabilityTests'

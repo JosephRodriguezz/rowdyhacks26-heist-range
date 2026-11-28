@@ -70,6 +70,18 @@ def reverify(
             f"reverify only applies to a 'vulnerable' candidate, got {candidate.verdict!r}"
         )
     reverification = test_fn(**kwargs)
+    # A caller error (wrong test_fn/kwargs for this candidate), not a genuine
+    # experimental ambiguity: "confirmed" must mean the same claim was
+    # independently reproduced, never merely that some vulnerable verdict came
+    # back from a function call. Fail loud here, the same way an unknown
+    # identity_ref is a caller error elsewhere in this package, rather than
+    # silently reporting agreement with a claim the referee never actually tested.
+    if (reverification.target_id, reverification.vulnerability) != (candidate.target_id, candidate.vulnerability):
+        raise RefereeError(
+            "reverification does not match the candidate's claim: "
+            f"candidate is {candidate.vulnerability!r} on {candidate.target_id!r}, "
+            f"reverification is {reverification.vulnerability!r} on {reverification.target_id!r}"
+        )
     if reverification.verdict == "vulnerable":
         status: RefereeStatus = "confirmed"
     elif reverification.verdict == "not_vulnerable":
