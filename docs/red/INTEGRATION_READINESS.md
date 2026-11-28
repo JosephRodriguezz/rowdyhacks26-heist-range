@@ -1,6 +1,8 @@
 # Red integration readiness
 
-**Status:** Standalone preparation works locally. Core/bank/Blue integration and real-model performance remain unverified. **Owners:** Joseph, Diego, and Aaron.
+**Archived — written for the original 4-owner integration (Joseph, Diego, Aaron coordinating Red/core/Blue), largely superseded by [the production-readiness audit](PRODUCTION_READINESS_AUDIT.md).** Aaron owns the whole repository solo now. Kept for history; the connection table below still names real, mostly-unbuilt gaps (no core/API layer exists), just not as a cross-owner handoff anymore.
+
+**Status:** Standalone preparation works locally. Core/bank/Blue integration and real-model performance remain unverified.
 
 The Red branch supplies Scout/Operator orchestration, a private evidence/task board, typed proposals, enforced local actions and limits, lesson material, a disposable six-family lab, and independent local evaluation. Its fixture-provider test demonstrates concurrent handoff and response revision; it does not prove a real model can reliably discover or adapt.
 

@@ -1,6 +1,6 @@
 # Red prototype evaluation cases
 
-**Status:** Implemented deterministic coverage plus a fixture-driven coordination trace; no real remote-model performance result exists. **Owner:** Joseph.
+**Status:** Implemented deterministic coverage plus a fixture-driven coordination trace; no real remote-model performance result exists. **Owner:** Aaron (originally Joseph's packet during the hackathon — see [AGENTS.md](../../AGENTS.md)).
 
 Evaluate the [standalone prototype](PROTOTYPE_SPEC.md) using the [project evaluation principles](../EVALUATION_PLAN.md). Separate valid measurement, mission outcome, adaptive behavior, and deterministic policy enforcement. A model failure or an invalid target reset should not be reported as Blue success.
 

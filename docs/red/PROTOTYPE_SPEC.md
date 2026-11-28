@@ -1,6 +1,6 @@
 # Red Team standalone prototype specification
 
-**Status:** Standalone prototype v0.3 implemented. **Owner:** Joseph. **Updated:** 2026-10-03.
+**Status:** Standalone prototype v0.3 implemented, since grown well past this spec — see [the production-readiness audit](PRODUCTION_READINESS_AUDIT.md). **Owner:** Aaron (originally Joseph's packet during the hackathon — see [AGENTS.md](../../AGENTS.md)). **Updated:** 2026-10-03.
 
 The prototype implements the agreed preparation scope in Python's standard library. Local interface details are implementation choices for this standalone experiment; they do not amend the shared integration contracts. A fixture-provider test demonstrates control flow, but no real remote-model run or agent-performance result exists yet.
 

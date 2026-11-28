@@ -1,8 +1,8 @@
 # Red Team prototype preparation
 
-**Owner:** Joseph. **Status:** Standalone prototype implemented; integration and measured remote-model behavior remain future work.
+**Owner:** Aaron (originally written when Joseph owned this packet during the hackathon; Aaron now owns the whole repository solo — see [AGENTS.md](../../AGENTS.md)). **Status:** Standalone prototype implemented and actively developed well past this packet's original scope — see [the production-readiness audit](PRODUCTION_READINESS_AUDIT.md) for the current direction.
 
-This packet describes the standalone Red prototype. It uses a disposable local web app to examine how Scout and Operator discover, test, and revise candidate paths toward protected synthetic vault data. It prepares the Red subsystem for possible integration during the hackathon.
+This packet describes the standalone Red prototype. It uses a disposable local web app to examine how Scout and Operator discover, test, and revise candidate paths toward protected synthetic vault data. It was originally written to prepare the Red subsystem for possible integration during the hackathon; that integration target no longer applies, but the prototype itself is live, ongoing work.
 
 - [Prototype specification](PROTOTYPE_SPEC.md) — implemented boundaries and local action, coordination, and evidence behavior.
 - [Evaluation cases](EVALUATION_CASES.md) — mission, adaptation, isolation, and failure checks.

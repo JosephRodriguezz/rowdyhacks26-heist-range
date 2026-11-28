@@ -1,5 +1,7 @@
 # Draft integration contracts
 
+**Archived — written for the original 4-owner hackathon integration (Red/Blue/core/arena), not current.** Aaron owns the whole repository solo now; see [AGENTS.md](../AGENTS.md)'s "Project state" section. Kept for history.
+
 **Status:** Draft 0.1 for parallel planning. These shapes are implementation-neutral. The team should agree on field names and validation rules before event integration; they do not select a language, transport, or agent framework.
 
 ## Contract rules

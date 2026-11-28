@@ -1,9 +1,10 @@
 # Standalone availability (load/recovery) scenario
 
-**Status:** Implemented on the `red/availability-ddos` branch, off `codex/red-team-design`. Not reviewed or
-merged by Joseph. **Scope:** extends the standalone Red prototype only; it does not touch Diego's
-core/bank, Aaron's Blue agents, or Omar's arena. **Owner review needed before this becomes part of the
-event build.**
+**Status:** Implemented on the `red/availability-ddos` branch, off `codex/red-team-design`, and since
+merged into `main` through later branches. **Scope:** extends the standalone Red prototype only; it
+never touched a real core/bank, Blue agents, or an arena, none of which exist as separate owners anymore
+-- there is no "event build" left to become part of; this is just part of the ongoing `red/prototype/`
+work now.
 
 ## Why this exists
 

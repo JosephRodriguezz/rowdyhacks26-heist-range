@@ -1,5 +1,7 @@
 # Joseph — Red Team
 
+**Archived — historical hackathon role packet, not current.** Red (`red/prototype/`) is now Aaron's, continued well past this packet's original scope. See [AGENTS.md](../../AGENTS.md)'s "Project state" section.
+
 ## Mission
 
 Build the Red side of the first vault-access contest. Red explores the registered bank lab, gathers evidence, evaluates supported paths, and adapts during the run. It should not enter with a known exploit sequence or access to the seeded answer key.

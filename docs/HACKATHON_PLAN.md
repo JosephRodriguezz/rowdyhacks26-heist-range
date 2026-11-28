@@ -1,5 +1,7 @@
 # Hackathon plan
 
+**Archived — the hackathon and its event/gate structure are over.** This project continues as Aaron's solo work, not toward this plan's original contest/demo. See [AGENTS.md](../AGENTS.md)'s "Project state" section and [the production-readiness audit](red/PRODUCTION_READINESS_AUDIT.md) for the current direction. Kept for history.
+
 This plan separates work that can prepare the team from the integrated contest that will be built during the event. It is a sequence of dependency gates, not a promise that every stretch goal will fit.
 
 ## Before the event: prepare the team

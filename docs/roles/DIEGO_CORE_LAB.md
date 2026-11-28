@@ -1,5 +1,7 @@
 # Diego — Core and bank lab
 
+**Archived — historical hackathon role packet, not current.** See [AGENTS.md](../../AGENTS.md)'s "Project state" section.
+
 ## Mission
 
 Own the system boundary that makes the contest safe, observable, repeatable, and gradable. The **core** is the control plane, not just the bank website: it controls sessions and task dispatch, validates registered target/capability use, enforces budgets and cancellation, records and routes events, and asks an independent referee to evaluate the objective.

@@ -1,5 +1,7 @@
 # Omar — Arena and judge interface
 
+**Archived — historical hackathon role packet, not current.** See [AGENTS.md](../../AGENTS.md)'s "Project state" section.
+
 ## Mission
 
 Build a judge-facing interface that makes the live contest understandable: which agents are active, what they are tasked with, what evidence has appeared, how the bank target is behaving, and what the referee concluded.

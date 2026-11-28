@@ -1,5 +1,7 @@
 # Evaluation plan
 
+**Partially archived:** the evidence-based iteration principles below still apply, but references to "the team," Diego, judges, and the arena describe the original hackathon structure and are no longer current — see [AGENTS.md](../AGENTS.md)'s "Project state" section.
+
 Evaluation runs are the learning loop for improving Red and Blue. Use repeatable, authorized lab scenarios and record enough evidence to tell a real improvement from a lucky run or a misleading display. Do not tune agents against hidden judge answers or report conclusions from one unrepeatable run as established performance.
 
 ## Evaluation principles

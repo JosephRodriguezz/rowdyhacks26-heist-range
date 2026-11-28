@@ -1,5 +1,7 @@
 # Aaron — Blue Team
 
+**Archived — historical hackathon role packet, not current.** See [AGENTS.md](../../AGENTS.md)'s "Project state" section.
+
 ## Mission
 
 Extend Aaron’s existing Blue implementation into a contest-time monitoring and response capability. Preserve its useful behavior and tests; inventory and verify what exists before changing its architecture. Blue should defend independently from Red’s private reasoning.

@@ -1,5 +1,7 @@
 # Discord team brief
 
+**Archived — historical hackathon-era team communication, not current.** There's no active team Discord for this project anymore; it's Aaron's solo continuation. See [AGENTS.md](../AGENTS.md)'s "Project state" section.
+
 Copy-ready project update. The repository is currently private, so teammates will need Joseph to grant access before they can open it.
 
 ---

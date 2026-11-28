@@ -1,5 +1,7 @@
 # Project brief
 
+**Archived — this describes the original hackathon pitch (a live judged Red-vs-Blue demo), not the current project.** See [AGENTS.md](../AGENTS.md)'s "Project state" section for what this actually is now (Aaron's solo, client-pluggable pentest engine). Kept for history.
+
 ## Working concept
 
 Build an adaptive, heist-themed cyber range for a live Red Team vs. Blue Team contest. The target is a purpose-built, fictional bank website/API running in an isolated, resettable lab. The demo should let judges see how Red investigates, how Blue responds independently, and what the referee can verify.
