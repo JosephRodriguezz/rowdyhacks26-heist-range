@@ -120,7 +120,22 @@ the repository had no core HTTP tool interface or target registry; this branch n
 a local bounded executor for integration tests, while the production assessment API and
 service orchestration remain open.
 
-**Correction, 2026-10-27:** the "Member 2 / Member 3 / Member 4" roles above are from the
+**Correction, 2026-11-28, confirmed directly by Aaron (superseding the 2026-10-27 note
+below, kept struck through for history):** there is no team. The hackathon ended. Aaron
+owns this entire repository solo -- not just Red, all of it. There is no "Member 2,"
+"Member 3," or "Member 4" staffed by anyone, and no one to coordinate those roles with.
+**Codex is a tool Aaron directs, the same way he directs Claude -- not an independent
+teammate with fixed territory.** Joseph may occasionally contribute but isn't a primary
+owner and nothing here should wait on him.
+
+That means the "red/lab/core directories are Codex's, Claude shouldn't rewrite them"
+boundary below was never really a team-ownership rule -- it was Aaron's own choice to
+keep this slice and `red/prototype/` as two independent tracks for now (see the
+2026-10-27 note above), reconciling them later rather than forcing a merge of either
+immediately. Either Claude or Codex can be asked to touch either codebase; it's Aaron's
+call each time, not a fixed boundary.
+
+~~Correction, 2026-10-27: the "Member 2 / Member 3 / Member 4" roles above are from the
 original 4-person packet. Per the `gate-status` thread on `Mayo` (2026-10-04, reaffirmed
 since), the team restructured: Joseph owns Blue, Aaron owns Red. Whether anyone is still
 actively staffing a distinct "Member 2" (core/shared-interfaces) or "Member 4"
@@ -128,12 +143,12 @@ actively staffing a distinct "Member 2" (core/shared-interfaces) or "Member 4"
 note can confirm -- if you're coordinating against roles that aren't actually staffed
 anymore, that coordination may stall on nobody being there to answer. Worth confirming
 directly with Aaron/Joseph rather than assuming the original packet's org chart still
-holds.
+holds.~~
 
-Ownership of the code itself is unchanged: the red/lab/core directories on this branch
+~~Ownership of the code itself is unchanged: the red/lab/core directories on this branch
 are Codex's to build, Claude should not independently rewrite these modules or their
 interfaces, and the same restraint applies in reverse. This boundary can be changed by a
-new user direction.
+new user direction.~~
 
 Other contributors may continue unrelated work. Preserve their changes, including
 current untracked design and Unity files in the other checkout.
