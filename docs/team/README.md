@@ -1,5 +1,7 @@
 # Four-person build framework
 
+**Archived — the hackathon ended; there is no four-person team.** Aaron owns this repository solo now; Codex is a tool he directs, not an independent Member. Note this numbering also conflicts with the named role packets in `docs/roles/` (which assign Joseph/Aaron/Diego/Omar to Red/Blue/core/arena differently than this file's Member 1-4 roster does) — the two were competing proposals from different planning phases, never reconciled, and neither is current. Kept for history.
+
 Build four separately testable modules in one repository. Use separate clones and branches, then combine through small pull requests. Do not create four incompatible applications.
 
 | Member | Ownership | First working handoff | Branch |

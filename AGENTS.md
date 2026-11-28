@@ -1,8 +1,8 @@
 # Repository working rules
 
-Read README.md and docs/PROJECT_SPEC.md before implementation. This repository currently contains planning documents and a sample-data UI preview, not a working security platform.
+**Current state:** the hackathon ended. This is now Aaron's solo continuation of the project, not an active 4-person team effort. There's no "Member 2" coordinating anything, and no team to read an "assigned member packet" for -- `docs/team/*` and `docs/roles/*` describe two different, mutually-inconsistent historical proposals for a team that no longer exists; both are archived (see the banners in those files). Codex is a tool Aaron directs, the same as Claude, not an independent Member with fixed territory. Joseph may occasionally contribute but isn't a primary owner.
 
-For team work, read docs/team/README.md and the assigned member packet. Preserve directory ownership and shared/contracts/README.md interfaces. Member 2 coordinates contract and root infrastructure changes.
+Read README.md and docs/PROJECT_SPEC.md before implementation. This repository currently contains planning documents and a sample-data UI preview, not a working security platform. Preserve directory ownership and shared/contracts/README.md interfaces where they're still real boundaries; raise a real architectural change with Aaron directly rather than through the old team-contract process.
 
 - Work within the requested task; preserve unrelated changes and established interfaces.
 - Keep the first end-to-end access-control scenario reliable before adding specialists or broader network scenarios.

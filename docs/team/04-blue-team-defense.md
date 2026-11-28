@@ -1,5 +1,7 @@
 # Member 4 — Blue team and defensive actions
 
+**Archived — historical, not current.** See [docs/team/README.md](README.md). Note: `blue-team/AGENTS.md` also uses "Member 4" to mean "the human approver" in its orchestrator workflow — a different, unrelated use of the same label from this packet's "Member 4 owns the blue agent."
+
 ## Mission
 
 Make blue an active defender: detect suspicious behavior from telemetry, propose a bounded response, and help produce a durable code fix. The independent referee decides whether the response worked.

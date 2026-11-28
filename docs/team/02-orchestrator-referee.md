@@ -1,5 +1,7 @@
 # Member 2 — Orchestration, referee, and integration
 
+**Archived — historical, not current.** See [docs/team/README.md](README.md).
+
 ## Mission
 
 Connect all four modules and make outcomes trustworthy. Own deterministic lifecycle control, API contracts, persistence, independent verification, and the final integrated launch command.

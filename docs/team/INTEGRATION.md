@@ -1,5 +1,7 @@
 # Integration checklist
 
+**Archived — historical, not current.** See [docs/team/README.md](README.md).
+
 ## Merge order
 
 1. Shared contracts and fixtures (this starter kit).

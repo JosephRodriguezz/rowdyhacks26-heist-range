@@ -1,5 +1,7 @@
 # Member 1 — Character arena and frontend
 
+**Archived — historical, not current.** See [docs/team/README.md](README.md).
+
 ## Mission
 
 Make the exercise understandable and fun for a judge who has never used the project. Use flat 2D robber, police officer, and independent auditor characters inside a fixed-perspective 3D-style downtown city. The bank is the lab target: lobby = website, security gate = API access control, vault = private data. Preserve clickable character inspection and evidence-based outcomes. The current preview uses a clearly labeled bank-themed storefront fixture; coordinate any future bank-record contract migration with Members 2 and 3.

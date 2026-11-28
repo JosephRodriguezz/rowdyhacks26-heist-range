@@ -1,5 +1,7 @@
 # Member 3 — Red team and vulnerable lab
 
+**The "Member 3"/four-person framing is archived — there is no team, Aaron owns everything solo.** The technical packet below is not purely historical, though: it's the spec Codex is actually building against for the access-control milestone (see `docs/RED_TEAM_HANDOFF.md` on `codex-red-team`, and PR #5). Read "Member 2"/"Member 4" in the text below as "whoever owns core/patches, if anyone does" rather than a live coordination requirement.
+
 ## Mission
 
 Build the real, resettable target and a red agent that can discover its ownership flaw through application behavior. Shipping the target first unblocks all other members.

@@ -1,12 +1,14 @@
 # Blue-team rules for Claude, Codex, and Antigravity
 
-This is the canonical rulebook for every model working on the blue team on the `Mayo` branch. The repository's root `AGENTS.md` is the team-wide contract and still applies. Small `AGENTS.md` files in the blue folders only point here.
+**Current state:** the hackathon team is gone; this is Aaron's solo project now. Everywhere below, "Member 4" means Aaron specifically, not a role someone else fills -- there is no separate blue-team owner distinct from Aaron. The elaborate multi-model propose/vote/review workflow below still works mechanically if Aaron chooses to use it (treating Claude/Codex/Antigravity as independent reviewers of each other is still a reasonable way to get a second opinion solo), but it's optional tooling now, not an enforced team process with other humans involved. The repository's root `AGENTS.md` still applies.
+
+This is the canonical rulebook for every model working on the blue team on the `Mayo` branch. Small `AGENTS.md` files in the blue folders only point here.
 
 ## Authority
 
 From highest to lowest. No lower layer can override a higher one.
 
-1. **The human** (Member 4) approves implementation, resolves escalations, and closes tasks.
+1. **The human** (Aaron) approves implementation, resolves escalations, and closes tasks.
 2. **The orchestrator** (`blue-team/bin/orchestrate.py` and `state.py`) owns workflow state and counts votes and reviews.
 3. **Deterministic rules and tests**: git hooks, run snapshots, schemas, and the check suite.
 4. **Independent multi-model review.**
